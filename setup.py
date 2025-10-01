@@ -53,10 +53,10 @@ setup(
     #
     # This field corresponds to the "Description" metadata field:
     # https://packaging.python.org/specifications/core-metadata/#description-optional
-    version='4.0.11',
+    version='4.1.0',
     author="Chetan Jain",
     author_email="chetan@omkar.cloud",
-    description="This tool helps you recover deleted files within your VSCode History.",
+    description="This tool helps you recover deleted files within your VSCode/Cursor History.",
     license="MIT",
     keywords=["vscode file recovery", "recover vs code files"],
     url="https://github.com/Chetan11-dev/vscode_deleted_file_recovery",
