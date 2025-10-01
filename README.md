@@ -1,12 +1,15 @@
 
-**VSCode Deleted File Recovery Tool**
+**VSCode/Cursor Deleted File Recovery Tool**
 
-This tool helps you recover deleted files from your VSCode History.
+This tool helps you recover deleted files from your VSCode or Cursor editor history.
 
 **Features:**
 
-* **File Search:** Scans vscode history for traces of deleted files.
-* **Recovery:** Restores deleted files to a designated `_recovery` folder, organized to match original file structure.
+* **File Search:** Scans VSCode/Cursor history for traces of deleted files.
+* **Recovery:** Restores deleted files to a designated `Recovery` folder, organized to match original file structure.
+* **Cursor Support:** Now supports Cursor editor in addition to VSCode.
+* **Remote Support:** Handles remote development scenarios (SSH, WSL, Dev Containers).
+* **Improved Error Handling:** Gracefully handles corrupted or empty history files.
 
 **Usage**
 
